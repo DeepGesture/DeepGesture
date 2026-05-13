@@ -1,6 +1,6 @@
 # --------- pytorch --------- #
 torch>=2.9.1
-torchvision>=0.24.1
+torchvision>=0.27.0
 lightning>=2.6.0
 torchmetrics>=1.8.2
 
